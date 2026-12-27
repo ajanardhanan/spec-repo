@@ -1,4 +1,5 @@
 # Cross-Repo Change RFC (RFC-LIB-209-v1): Damaged-Item Incident Reporting, Replacement Fee Assessment & Book Retirement
+
 **Author Agent:** AWS Kiro | **GitHub Org:** `github.com/ajanardhanan` (github-live) | **Template:** `ajanardhanan/spec-repo/governance/cross-repo-rfc-template.md` | **Revision:** v1
 
 ## 1. Summary
