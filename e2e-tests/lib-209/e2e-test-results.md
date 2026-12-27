@@ -6,16 +6,16 @@
 | **Impacted Repositories** | `aws-serverless-books-api-sample`, `aws-serverless-members-api-sample`, `aws-serverless-loans-api-sample`, `aws-serverless-notifications-worker-sample` |
 | **DryDock Sandbox** | `lib-209` ([Open DryDock Console](https://drydock-deploy-platform-421581751516.us-central1.run.app)) |
 | **E2E Test Suite** | `e2e-tests/lib-209/lib-209.e2e.test.ts` |
-| **Executed At** | 2026-12-27T01:46:12.026Z |
-| **E2E Result** | **4 Passed / 0 Failed** (722ms) |
+| **Executed At** | 2026-12-27T01:47:22.826Z |
+| **E2E Result** | **4 Passed / 0 Failed** (711ms) |
 
 ## End-to-End Integration Test Cases
 | Test Case | Status | Duration |
 |---|---|---|
-| E2E-01: verifies live DryDock sandbox is ACTIVE with all impacted services overlaid | **PASS** | 120ms |
-| E2E-02: verifies W3C baggage routing table and Istio VirtualService isolation for HTTP APIs | **PASS** | 29ms |
-| E2E-03: verifies AWS SNS->SQS Subscription Filter Policies guarantee zero baseline queue draining | **PASS** | 23ms |
-| E2E-04: verifies tiered data isolation plan and shift-left banking guardrails passed | **PASS** | 20ms |
+| E2E-01: verifies live DryDock sandbox is ACTIVE with all impacted services overlaid | **PASS** | 136ms |
+| E2E-02: verifies W3C baggage routing table and Istio VirtualService isolation for HTTP APIs | **PASS** | 24ms |
+| E2E-03: verifies AWS SNS->SQS Subscription Filter Policies guarantee zero baseline queue draining | **PASS** | 34ms |
+| E2E-04: verifies tiered data isolation plan and shift-left banking guardrails passed | **PASS** | 21ms |
 
 ## Per-Component Test Suites & Checked-In Results
 | Repository | Passed / Failed | Component Test File | Checked-In Test Results |
@@ -28,11 +28,11 @@
 ## Raw E2E `node --test` Output
 ```text
 ▶ LIB-209 — End-to-End Cross-Repo Integration & DryDock Isolation Suite
-  ✔ E2E-01: verifies live DryDock sandbox is ACTIVE with all impacted services overlaid (120.16044ms)
-  ✔ E2E-02: verifies W3C baggage routing table and Istio VirtualService isolation for HTTP APIs (28.862253ms)
-  ✔ E2E-03: verifies AWS SNS->SQS Subscription Filter Policies guarantee zero baseline queue draining (23.380559ms)
-  ✔ E2E-04: verifies tiered data isolation plan and shift-left banking guardrails passed (19.570659ms)
-✔ LIB-209 — End-to-End Cross-Repo Integration & DryDock Isolation Suite (194.054204ms)
+  ✔ E2E-01: verifies live DryDock sandbox is ACTIVE with all impacted services overlaid (135.583594ms)
+  ✔ E2E-02: verifies W3C baggage routing table and Istio VirtualService isolation for HTTP APIs (23.70056ms)
+  ✔ E2E-03: verifies AWS SNS->SQS Subscription Filter Policies guarantee zero baseline queue draining (33.603504ms)
+  ✔ E2E-04: verifies tiered data isolation plan and shift-left banking guardrails passed (20.74258ms)
+✔ LIB-209 — End-to-End Cross-Repo Integration & DryDock Isolation Suite (215.744724ms)
 ℹ tests 4
 ℹ suites 1
 ℹ pass 4
@@ -40,5 +40,5 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 512.253389
+ℹ duration_ms 638.933016
 ```
